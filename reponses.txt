@@ -1,4 +1,16 @@
-1. Le dossier de travail contient les fichiers édités, la zone de préparation (git add) sélectionne les changements à sauvegarder, et l'historique (git commit) enregistre définitivement ces versions.
-2. Avant git add, git status affiche les fichiers modifiés ou non suivis (en rouge) ; après git add, il confirme ceux prêts pour le commit (en vert).
-3. Un message clair permet d'identifier rapidement le contenu de chaque sauvegarde sans relire tout le code.
-4. Git est un outil local de gestion de versions sur ordinateur, tandis que GitHub est une plateforme en ligne qui héberge ces projets et facilite le partage.
+Le dossier de travail corresponds à l'espace dans lequel les fichiers sont édités;
+La zone de préparation permet de sélectionner, à l'aide de la commande git add, les fichiers à inclure dans le prochain enregistrement;
+L'historique correspond à l'ensemble des versions enregistrées grâce à la commande git commit.
+
+Avant la commande git add, la commande git status affiche les fichiers modifiés ou non suivis.
+Après la commande git add, elle affiche les fichiers prêts à être enregistrés, c'est-à-dire placés dans la zone de préparation.
+
+Le message de commit permet de décrire de manière claire et précisec(brièvement) les modifications apportées.
+En gros, il facilite la compréhension de l'historique du projet.
+
+Git est un logiciel de gestion de versions qui permet d'enregistrer l'évolution des fichiers et de revenir à une version précédente si nécessaire.
+GitHub est une plateforme en ligne qui permet de sauvegarder, 
+de partager et de collaborer sur des projets gérés avec Git.
+
+
+
